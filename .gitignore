@@ -1,0 +1,51 @@
+# =======================
+# General
+# =======================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+*~
+*.log
+
+# =======================
+# IDEs and Editors
+# =======================
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.project
+*.classpath
+*.settings/
+
+# =======================
+# Frontend (Node/React/Vite)
+# =======================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/coverage/
+frontend/.npm/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# =======================
+# Backend (Java/Spring Boot/Maven)
+# =======================
+backend/target/
+backend/pom.xml.tag
+backend/pom.xml.releaseBackup
+backend/pom.xml.versionsBackup
+backend/pom.xml.next
+backend/release.properties
+backend/dependency-reduced-pom.xml
+backend/buildNumber.properties
+backend/.mvn/timing.properties
+backend/.mvn/wrapper/maven-wrapper.jar
